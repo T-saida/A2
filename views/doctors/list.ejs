@@ -1,0 +1,21 @@
+<%- include('../partials/header') %>
+<h1>Doctors</h1>
+<p><a href="/doctors/new">+ Add doctor</a></p>
+<form method="GET" action="/doctors">
+  <input name="q" placeholder="Name or room" value="<%= query.q %>">
+  <select name="specialty"><option value="">All specialties</option>
+    <% SPECIALTIES.forEach((s) => { %><option <%= query.specialty === s ? 'selected' : '' %>><%= s %></option><% }) %>
+  </select>
+  <select name="sort">
+    <option value="fullName">By name</option>
+    <option value="experienceYears" <%= query.sort === 'experienceYears' ? 'selected' : '' %>>By experience</option>
+  </select>
+  <button>Apply</button>
+</form>
+<ul>
+  <% items.forEach((d) => { %>
+    <li><a href="/doctors/<%= d.id %>"><%= d.fullName %></a>: <%= d.specialty %>, room <%= d.room %>, <%= d.experienceYears %> years</li>
+  <% }) %>
+</ul>
+<% if (!items.length) { %><p>No doctors found</p><% } %>
+<%- include('../partials/footer') %>

@@ -1,0 +1,10 @@
+<%- include('../partials/header') %>
+<h1><%= d.fullName %></h1>
+<p>Specialty: <%= d.specialty %></p>
+<p>Experience: <%= d.experienceYears %> years</p>
+<p>Room: <%= d.room %></p>
+<p>Working days: <%= d.workingDays.join(', ') %></p>
+<p>Slot: <%= d.slotMinutes %> min</p>
+<p><a href="/doctors/<%= d.id %>/edit">Edit</a></p>
+<form method="POST" action="/doctors/<%= d.id %>/delete"><button>Delete</button></form>
+<%- include('../partials/footer') %>

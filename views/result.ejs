@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+<h1>Result</h1>
+<p>Weight: <%= entry.input.weight %> kg · Height: <%= entry.input.height %> cm · Age: <%= entry.input.age %></p>
+<p class="big">BMI: <%= entry.result.bmi %></p>
+<% if (entry.result.category) { %>
+  <p><span class="badge cat-<%= entry.result.category %>">Category: <%= entry.result.category %></span></p>
+  <p>Healthy weight: <%= entry.result.healthyWeightKg.min %>–<%= entry.result.healthyWeightKg.max %> kg</p>
+<% } else { %>
+  <p><%= entry.result.message %></p>
+<% } %>
+<p><a href="/">Calculate again</a></p>
+<h2>Last 10 calculations</h2>
+<ul>
+  <% history.forEach((e) => { %>
+    <li><%= e.createdAt %>: BMI <%= e.result.bmi %> (<%= e.result.category || 'under 18' %>)</li>
+  <% }) %>
+</ul>
+<%- include('partials/footer') %>

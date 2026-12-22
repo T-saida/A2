@@ -1,0 +1,22 @@
+<%- include('../partials/header') %>
+<h1><%= id ? 'Edit doctor' : 'New doctor' %></h1>
+<form method="POST" action="<%= id ? '/doctors/' + id : '/doctors' %>">
+  <% [['fullName', 'Full name'], ['experienceYears', 'Experience (years)'], ['room', 'Room'], ['slotMinutes', 'Slot (minutes)']].forEach(([n, label]) => { %>
+    <label for="<%= n %>"><%= label %></label>
+    <input id="<%= n %>" name="<%= n %>" value="<%= values[n] %>">
+    <span class="error"><%= errors[n] %></span>
+  <% }) %>
+  <label for="specialty">Specialty</label>
+  <select id="specialty" name="specialty">
+    <% SPECIALTIES.forEach((s) => { %><option <%= values.specialty === s ? 'selected' : '' %>><%= s %></option><% }) %>
+  </select>
+  <span class="error"><%= errors.specialty %></span>
+  <p>Working days:
+    <% DAYS.forEach((day) => { %>
+      <label><input type="checkbox" name="workingDays" value="<%= day %>" <%= (values.workingDays || []).includes(day) ? 'checked' : '' %>> <%= day %></label>
+    <% }) %>
+  </p>
+  <span class="error"><%= errors.workingDays %></span>
+  <button>Save</button>
+</form>
+<%- include('../partials/footer') %>
