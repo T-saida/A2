@@ -1,0 +1,111 @@
+[
+  {
+    "id": "1",
+    "fullName": "Saida Tleugeldi (251649)",
+    "specialty": "therapist",
+    "experienceYears": 3,
+    "room": "101",
+    "workingDays": [
+      "Mon",
+      "Wed"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  },
+  {
+    "id": "2",
+    "fullName": "Aidar Serikov",
+    "specialty": "cardiologist",
+    "experienceYears": 12,
+    "room": "102",
+    "workingDays": [
+      "Tue",
+      "Thu"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  },
+  {
+    "id": "3",
+    "fullName": "Dana Akhmetova",
+    "specialty": "pediatrician",
+    "experienceYears": 8,
+    "room": "103",
+    "workingDays": [
+      "Mon",
+      "Fri"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  },
+  {
+    "id": "4",
+    "fullName": "Marat Ibraev",
+    "specialty": "surgeon",
+    "experienceYears": 20,
+    "room": "104",
+    "workingDays": [
+      "Wed"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  },
+  {
+    "id": "5",
+    "fullName": "Aliya Nurlanova",
+    "specialty": "neurologist",
+    "experienceYears": 6,
+    "room": "105",
+    "workingDays": [
+      "Thu",
+      "Sat"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  },
+  {
+    "id": "6",
+    "fullName": "Timur Kassym",
+    "specialty": "therapist",
+    "experienceYears": 15,
+    "room": "101",
+    "workingDays": [
+      "Tue",
+      "Fri"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  },
+  {
+    "id": "7",
+    "fullName": "Zhanna Omarova",
+    "specialty": "cardiologist",
+    "experienceYears": 9,
+    "room": "201",
+    "workingDays": [
+      "Mon"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  },
+  {
+    "id": "8",
+    "fullName": "Yerlan Bekov",
+    "specialty": "surgeon",
+    "experienceYears": 25,
+    "room": "202",
+    "workingDays": [
+      "Fri"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-22T10:46:25.700Z",
+    "updatedAt": "2026-12-22T10:46:25.700Z"
+  }
+]
