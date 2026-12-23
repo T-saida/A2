@@ -31,5 +31,9 @@ Open `http://localhost:3000`
 Two doctors cannot use the same room on the same day (`409 Conflict`).
 
 ## Screenshots
+<img width="1462" height="927" alt="image" src="https://github.com/user-attachments/assets/5a870c8d-4765-491d-95ea-d1538c700399" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7e143946-9e53-4400-bf4f-b018615ae40e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/49d18454-19af-41a5-b9f2-a2273b266b76" />
 
 <!-- Add your screenshots here by dragging and dropping images into GitHub editor -->
